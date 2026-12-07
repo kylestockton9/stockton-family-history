@@ -2,7 +2,7 @@
 
 A family history website in three pages:
 
-- **Family tree** (`index.html`): a pedigree chart of 124 direct ancestors over 11 generations. Select anyone to see their details and the records that confirm them.
+- **Family tree** (`index.html`): a pedigree chart of 130 direct ancestors over 11 generations. Select anyone to see their details and the records that confirm them.
 - **Migration map** (`map.html`): an animated map that runs year by year from 1685 and shows where each ancestor was born, moved, married and died.
 - **Family history paper** (`paper.html`): a written account of every person and connection, with the evidence for each.
 
