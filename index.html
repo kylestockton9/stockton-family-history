@@ -42,7 +42,7 @@ body {
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
-.wrap { max-width: 1320px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+.wrap { margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
 h1 { font-family: var(--display); font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.05; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
 h2 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; margin: 0; text-wrap: balance; }
 .lede { margin: 6px 0 0; color: var(--muted); max-width: 65ch; }
@@ -53,8 +53,7 @@ h2 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; margin: 
 .qmark { font-family: var(--data); font-weight: 500; color: var(--flag); }
 .dashline { width: 22px; border-top: 2px dashed var(--muted); }
 
-.stage { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 18px; align-items: start; }
-@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-items: start; }
 
 .scroller {
   min-width: 0; overflow: auto; height: min(80vh, 860px);
@@ -85,6 +84,7 @@ h2 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; margin: 
 .card .q { color: var(--flag); font-weight: 500; }
 
 .panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.panel > * { max-width: 80ch; }
 .panel .rel { font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .panel h2 { font-size: 1.4rem; line-height: 1.15; }
 .panel dl { margin: 0; display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 6px 10px; font-size: 14px; }
@@ -95,7 +95,7 @@ h2 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; margin: 
 .panel .confirm ul, .panel .src ul { margin: 4px 0 0; padding-left: 18px; }
 .panel .src { font-size: 13px; color: var(--muted); }
 a { color: inherit; text-underline-offset: 2px; }
-.hint { font-size: 13px; color: var(--muted); margin: 0; }
+.hint { font-size: 13px; color: var(--muted); margin: 0; max-width: 100ch; }
 
 .kin { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px 28px; }
 .kin h3 { font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 4px; }
